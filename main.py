@@ -1,4 +1,4 @@
-from utils.plik import DataLoader
+from utils.data_loader import DataLoader
 
 def main():
 
